@@ -783,7 +783,7 @@
         ToChinese: ToChinese {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&macro_tap>, <&kp LC(LS(SPACE)) &to 0>;
+            bindings = <&macro_tap>, <&kp LC(SPACE) &to 0>;
 
             #bindings = <&macro_tap>, <&kp LA(LS(NUMBER_0)) &to 0>;
 
