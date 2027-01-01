@@ -239,8 +239,9 @@
         compatible = "zmk,combos";
 
                 lookup_hanzi {
-            bindings = <&kp LA(LC(S))C>;
+            bindings = <&kp LA(LC(S))>;
             key-positions = <29 30>;
+                };
 
                 lookup_hanzi_select {
             bindings = <&kp LC(LS(D))C>;
