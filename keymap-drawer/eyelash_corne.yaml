@@ -442,6 +442,10 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
 combos:
+- p: [29, 30]
+  k: Alt+Ctl+S
+- p: [28, 29]
+  k: LC(LS(D))C
 - p: [1, 15, 29]
   k: '&soft_off'
   l: [QWERTY, Shrome, Symbols, Nav, Shortcuts, OHNumber, One-Handed]
