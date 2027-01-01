@@ -238,6 +238,15 @@
     combos {
         compatible = "zmk,combos";
 
+                lookup_hanzi {
+            bindings = <&kp LA(LC(S))C>;
+            key-positions = <29 30>;
+
+                lookup_hanzi_select {
+            bindings = <&kp LC(LS(D))C>;
+            key-positions = <28 29>;
+        };
+
         softoff {
             bindings = <&soft_off>;
             key-positions = <1 15 29>;
